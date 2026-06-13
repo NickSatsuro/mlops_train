@@ -1,0 +1,21 @@
+[project]
+name = "mlops-project1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Nick Satsuro",email = "satsurono@yandex.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "pandas (>=2.0.0,<3.0.0)",
+    "joblib (>=1.5.3,<2.0.0)",
+    "mlflow (>=3.10.1,<4.0.0)",
+    "fastapi (>=0.136.3,<0.137.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
